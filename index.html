@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Memória - Oficina de Programação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Jogo da Memória</h1>
+        <p>Encontre todos os pares de veículos e símbolos!</p>
+    </header>
+
+    <main>
+        <section class="painel-controle">
+            <div class="info-box">
+                <span>Acertos: <strong id="acertos">0</strong>/8</span>
+            </div>
+            <div class="info-box">
+                <span>Tentativas: <strong id="tentativas">0</strong></span>
+            </div>
+            <div class="info-box">
+                <span>Tempo: <strong id="tempo">00:00</strong></span>
+            </div>
+            <button id="btn-reiniciar" onclick="reiniciarJogo()">Reiniciar Partida</button>
+        </section>
+
+        <div id="mensagem-vitoria" class="oculto">
+            <h2>🎉 Parabéns! Você venceu! 🎉</h2>
+        </div>
+
+        <section class="grade-jogo" id="grade"></section>
+    </main>
+
+    <script href="script.js" src="script.js"></script>
+</body>
+</html>
